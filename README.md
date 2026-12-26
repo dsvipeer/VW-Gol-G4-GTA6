@@ -25,6 +25,8 @@ Single player / offline only. Made and tested on VODKA; other setups have differ
 2. Copy the `mods` folder of the download into your launcher's folder and let it merge.
 3. In the launcher's Mods tab, check that `s21carloader` and `golg4` are on, then start the game.
 
+Updating from 1.0: copy the `mods` folder over the old one and replace the files.
+
 | | |
 |---|---|
 | Vehicle code | `0x94F2B19ACF97833E` |

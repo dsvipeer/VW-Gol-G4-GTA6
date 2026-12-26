@@ -1,6 +1,6 @@
 VOLKSWAGEN GOL G4 - add-on car for GTA VI
 by zVipeer
-Version 1.0
+Version 1.1
 
 (Portugues mais abaixo)
 
@@ -37,6 +37,9 @@ INSTALL
 4. In the launcher's Mods tab, check that s21carloader and golg4 are on.
 5. Start the game through the launcher. The first start takes a little longer.
 
+UPDATING FROM 1.0
+Close the game and copy the "mods" folder over the old one. Replace the files when asked.
+
 SPAWN
 Vehicle code:  0x94F2B19ACF97833E
 Name:          golg4
@@ -70,6 +73,8 @@ IT DOES NOT SHOW UP?
       game=D:\path\to\your\game
 - "would run past the archive": the loader has no room for all your add-on cars together,
   and then loads none of them. Turn another add-on car off in the Mods tab.
+- The dials stay still: another mod replaces the game's data.rpf, where the list of live
+  dials is. Turn that mod off to have them.
 
 
 ==================================================
@@ -106,6 +111,9 @@ INSTALACAO
 4. Na aba Mods do launcher, confira se s21carloader e golg4 estao ligados.
 5. Abra o jogo pelo launcher. A primeira vez demora um pouco mais.
 
+ATUALIZAR DA 1.0
+Feche o jogo e copie a pasta "mods" por cima da antiga. Substitua os arquivos.
+
 COMO CRIAR O CARRO
 Codigo do veiculo:  0x94F2B19ACF97833E
 Nome:               golg4
@@ -140,3 +148,5 @@ O CARRO NAO APARECE?
       game=D:\caminho\do\seu\jogo
 - "would run past the archive": o loader nao tem espaco para todos os seus carros add-on
   juntos, e entao nao carrega nenhum. Desligue outro carro add-on na aba Mods.
+- Os ponteiros do painel nao mexem: outro mod substitui o data.rpf do jogo, onde fica a
+  lista dos paineis. Desligue esse mod para eles funcionarem.
