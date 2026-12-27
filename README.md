@@ -45,3 +45,8 @@ Key already used by another mod? Change it in `scripts/lib/golg4_config.luau`. T
 Sell the car first if you own it or parked it in a garage, and save. Otherwise that save can stop on a black screen until the car is put back. Then delete `mods/golg4.dll` and the `mods/golg4` folder.
 
 Help with problems, and the instructions in Portuguese, are in [README.txt](README.txt).
+
+## Re-uploading
+Please do not re-upload this mod to other websites, in full or in part, and do not sell it or put it behind paid links. Share the link to this page instead. Videos and screenshots are welcome.
+
+The GTA VI conversion, texts, pictures and spawn menu are by zVipeer. The original 3D models belong to their authors.

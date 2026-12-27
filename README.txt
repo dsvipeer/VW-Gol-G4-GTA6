@@ -76,6 +76,14 @@ IT DOES NOT SHOW UP?
 - The dials stay still: another mod replaces the game's data.rpf, where the list of live
   dials is. Turn that mod off to have them.
 
+RE-UPLOADING
+Please do not re-upload this mod to other websites, in full or in part, and do not sell
+it or put it behind paid links. Share the link to the original page instead:
+https://github.com/dsvipeer/VW-Gol-G4-GTA6
+Videos and screenshots are welcome.
+The GTA VI conversion, texts, pictures and spawn menu are by zVipeer. The original 3D
+models belong to their authors.
+
 
 ==================================================
 PORTUGUES
@@ -150,3 +158,11 @@ O CARRO NAO APARECE?
   juntos, e entao nao carrega nenhum. Desligue outro carro add-on na aba Mods.
 - Os ponteiros do painel nao mexem: outro mod substitui o data.rpf do jogo, onde fica a
   lista dos paineis. Desligue esse mod para eles funcionarem.
+
+REPOSTAGEM
+Por favor, nao reposte este mod em outros sites, inteiro ou em partes, e nao venda nem
+coloque atras de links pagos. Compartilhe o link da pagina original:
+https://github.com/dsvipeer/VW-Gol-G4-GTA6
+Videos e capturas de tela sao bem-vindos.
+A conversao para GTA VI, os textos, as imagens e o menu de spawn sao de zVipeer. Os
+modelos 3D originais pertencem aos seus autores.
